@@ -1,0 +1,112 @@
+/* Dashboard Styles */
+
+.dashboard {
+  padding: 2rem 0;
+  min-height: calc(100vh - 100px);
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.slots-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.slots-table thead {
+  background-color: #f9fafb;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.slots-table th {
+  padding: 1rem;
+  text-align: left;
+  font-weight: 600;
+  color: #1f2937;
+  font-size: 14px;
+}
+
+.slots-table td {
+  padding: 1rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.slots-table tbody tr:hover {
+  background-color: #f9fafb;
+}
+
+.font-weight-600 {
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.progress-bar {
+  background-color: #e5e7eb;
+  border-radius: 8px;
+  height: 24px;
+  position: relative;
+  overflow: hidden;
+}
+
+.progress-fill {
+  background: linear-gradient(90deg, #0d9488 0%, #14b8a6 100%);
+  height: 100%;
+  transition: width 0.3s ease;
+  border-radius: 8px;
+}
+
+.progress-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 12px;
+  font-weight: 600;
+  color: #1f2937;
+  width: 100%;
+  text-align: center;
+}
+
+.stats-table {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+.stat-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background-color: #f9fafb;
+  border-radius: 8px;
+}
+
+.stat-row span {
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.stat-row strong {
+  font-size: 24px;
+  color: #0d9488;
+}
+
+@media (max-width: 768px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .slots-table {
+    font-size: 12px;
+  }
+
+  .slots-table th,
+  .slots-table td {
+    padding: 0.75rem 0.5rem;
+  }
+}

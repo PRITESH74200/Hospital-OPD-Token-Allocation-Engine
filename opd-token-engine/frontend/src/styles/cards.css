@@ -1,0 +1,84 @@
+/* Card Styles */
+
+.stat-card {
+  background-color: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e5e7eb;
+  transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+.stat-icon {
+  font-size: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+
+.stat-card-primary .stat-icon {
+  background-color: #d1f2eb;
+  color: #0d9488;
+}
+
+.stat-card-secondary .stat-icon {
+  background-color: #cffafe;
+  color: #0284c7;
+}
+
+.stat-card-success .stat-icon {
+  background-color: #dcfce7;
+  color: #16a34a;
+}
+
+.stat-card-warning .stat-icon {
+  background-color: #fef3c7;
+  color: #ea580c;
+}
+
+.stat-card-danger .stat-icon {
+  background-color: #fee2e2;
+  color: #dc2626;
+}
+
+.stat-content {
+  flex: 1;
+}
+
+.stat-title {
+  font-size: 12px;
+  color: #6b7280;
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+}
+
+.stat-value {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1f2937;
+  margin: 0.25rem 0 0;
+}
+
+.stat-trend {
+  font-size: 12px;
+  color: #16a34a;
+  margin: 0.25rem 0 0;
+}
+
+.stat-trend.negative {
+  color: #dc2626;
+}

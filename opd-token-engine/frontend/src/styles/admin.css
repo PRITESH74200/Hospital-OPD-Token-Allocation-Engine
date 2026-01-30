@@ -1,0 +1,105 @@
+/* Admin Panel Styles */
+
+.admin-panel {
+  padding: 2rem 0;
+  min-height: calc(100vh - 100px);
+}
+
+.admin-tabs {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.tab-button {
+  background: none;
+  border: none;
+  padding: 1rem 1.5rem;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  border-bottom: 3px solid transparent;
+  transition: all 0.3s ease;
+  color: #6b7280;
+}
+
+.tab-button:hover {
+  color: #0d9488;
+}
+
+.tab-button.active {
+  color: #0d9488;
+  border-bottom-color: #0d9488;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.doctors-table,
+.slots-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.doctors-table thead,
+.slots-table thead {
+  background-color: #f9fafb;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.doctors-table th,
+.slots-table th {
+  padding: 1rem;
+  text-align: left;
+  font-weight: 600;
+  color: #1f2937;
+  font-size: 14px;
+}
+
+.doctors-table td,
+.slots-table td {
+  padding: 1rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.doctors-table tbody tr:hover,
+.slots-table tbody tr:hover {
+  background-color: #f9fafb;
+}
+
+.font-weight-600 {
+  font-weight: 600;
+  color: #1f2937;
+}
+
+@media (max-width: 768px) {
+  .admin-tabs {
+    flex-wrap: wrap;
+  }
+
+  .tab-button {
+    padding: 0.75rem 1rem;
+    font-size: 14px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .doctors-table,
+  .slots-table {
+    font-size: 12px;
+  }
+
+  .doctors-table th,
+  .slots-table th,
+  .doctors-table td,
+  .slots-table td {
+    padding: 0.75rem 0.5rem;
+  }
+}
